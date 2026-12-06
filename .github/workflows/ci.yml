@@ -29,6 +29,6 @@ jobs:
           egress-policy: audit
       - uses: actions/checkout@v4.3.1
 
-      - uses: reviewdog/action-misspell@v1.27.0
+      - uses: reviewdog/action-misspell@v1.31.1
         with:
           reporter: github-pr-review
