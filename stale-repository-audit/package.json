@@ -8,6 +8,6 @@
     "@actions/core": "^1.11.1",
     "@actions/github": "^6.0.0",
     "js-yaml": "^4.1.0",
-    "minimatch": "^10.0.1"
+    "minimatch": "^11.0.0"
   }
 }
